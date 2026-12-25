@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1E5C54" />
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#E5EFEA" stroke-opacity="0.18" stroke-width="4" />
+  <!-- Minimalist soundwave + open book mark -->
+  <path
+    d="M128 332C168 312 214 316 256 340C298 316 344 312 384 332"
+    stroke="#F7F6F2"
+    stroke-width="24"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M128 366C168 346 214 350 256 374C298 350 344 346 384 366"
+    stroke="#E5EFEA"
+    stroke-opacity="0.6"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect x="156" y="206" width="28" height="84" rx="14" fill="#F7F6F2" />
+  <rect x="200" y="160" width="28" height="130" rx="14" fill="#F7F6F2" />
+  <rect x="242" y="132" width="28" height="158" rx="14" fill="#F7F6F2" />
+  <rect x="284" y="168" width="28" height="122" rx="14" fill="#F7F6F2" />
+  <rect x="328" y="214" width="28" height="76" rx="14" fill="#F7F6F2" />
+</svg>

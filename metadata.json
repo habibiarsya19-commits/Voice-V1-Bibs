@@ -1,0 +1,6 @@
+{
+  "name": "Ruang Baca",
+  "description": "Studio pembaca naskah bahasa Indonesia dengan suara pria tenang, jelas, dan profesional seperti pengajar, lengkap dengan tempo, jeda antar paragraf presisi, unduh WAV, dan riwayat lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
